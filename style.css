@@ -1,0 +1,88 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Center calculator */
+body {
+    height: 100vh;
+    background: #1e1e1e;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Calculator box */
+.calculator {
+    background: #2196f3;
+    padding: 20px;
+    border-radius: 15px;
+    width: 280px;
+}
+
+/* Display */
+#display {
+    width: 100%;
+    height: 60px;
+    font-size: 28px;
+    text-align: right;
+    padding: 10px;
+    border: none;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+/* Buttons grid */
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+/* Button style */
+button {
+    height: 50px;
+    font-size: 20px;
+    border: none;
+    border-radius: 8px;
+    background: #1976d2;
+    color: white;
+    cursor: pointer;
+}
+
+/* Hover */
+button:hover {
+    background: #0d47a1;
+}
+
+/* Special buttons */
+.operator {
+    background: #ff9800;
+}
+
+.operator:hover {
+    background: #e68900;
+}
+
+.equal {
+    background: #4caf50;
+    grid-row: span 2;
+}
+
+.equal:hover {
+    background: #388e3c;
+}
+
+.clear {
+    background: #f44336;
+}
+
+.delete {
+    background: #9c27b0;
+}
+
+.zero {
+    grid-column: span 2;
+}
